@@ -170,23 +170,52 @@ export const PORTFOLIO_COPY: Record<Locale, PortfolioCopy> = {
         ],
         stack: ['Node.js', 'React', 'Docker', 'MongoDB', 'PostgreSQL', 'Redis'],
       },
+      {
+        id: 'jarvis-drive',
+        title: 'J.A.R.V.I.S Drive',
+        badge: 'Produto Proprietário • Mobile & IA',
+        description:
+          'Assistente de voz nativo para Android focado em segurança no trânsito: lê e responde WhatsApp com a tela bloqueada, cruza convites com a agenda local e executa comandos proativos.',
+        highlights: [
+          'App Android (Kotlin + Jetpack Compose) com wake-word offline via Vosk PT-BR e HUD animada',
+          'Backend Node.js 22 + TypeScript + Docker com Google Gemini API (e fallback) + Baileys',
+          'Fila FIFO com watchdog de 90s, confirmação em 3 estados, testes Jest/JUnit e CI',
+        ],
+        stack: ['Kotlin', 'Jetpack Compose', 'Vosk', 'Node.js', 'Gemini API', 'Docker'],
+        githubUrl: 'https://github.com/brunoectory/jarvis-drive-showcase',
+      },
+      {
+        id: 'compara-precos-ja',
+        title: 'Compara Preços Já',
+        badge: 'Produção • Full Stack & IA',
+        description:
+          'Comparador de ofertas em produção com +109 mil produtos indexados em SQLite FTS5, alertas de preço no WhatsApp, painel administrativo PWA e observabilidade 24/7 via Telegram.',
+        highlights: [
+          'Busca full-text instantânea (SQLite WAL + FTS5) e ranqueamento inteligente anti-acessório',
+          'Análise automatizada de ofertas com Google Gemini API + fallback heurístico local',
+          'Nginx + Cloudflare, conformidade LGPD e monitoramento em tempo real na VPS',
+        ],
+        stack: ['Node.js', 'SQLite FTS5', 'Gemini API', 'Baileys', 'PWA', 'Nginx'],
+        githubUrl: 'https://github.com/brunoectory/comparaprecosja-showcase',
+        liveUrl: 'https://comparaprecosja.com.br',
+      },
     ],
     stackGroups: [
       {
         title: 'Backend & Tempo Real',
-        items: ['Node.js', 'TypeScript', 'Express', 'Java', 'Socket.IO', 'APIs RESTful', 'Microsserviços'],
+        items: ['Node.js', 'TypeScript', 'Express', 'Socket.IO', 'APIs RESTful', 'Microsserviços'],
       },
       {
-        title: 'Frontend',
-        items: ['React.js', 'TypeScript', 'JavaScript (ES6+)', 'Tailwind CSS', 'Vite', 'HTML5 / CSS3'],
+        title: 'Frontend & Mobile',
+        items: ['React.js', 'TypeScript', 'Tailwind CSS', 'Vite', 'Kotlin', 'Jetpack Compose (Android)'],
       },
       {
-        title: 'Bancos de Dados & Cache',
-        items: ['MongoDB', 'PostgreSQL', 'Redis (Pub/Sub & Cache)', 'Modelagem de Dados'],
+        title: 'IA, Bancos & Cache',
+        items: ['Google Gemini API', 'Vosk (STT offline)', 'MongoDB', 'PostgreSQL', 'SQLite (FTS5)', 'Redis (Pub/Sub)'],
       },
       {
         title: 'DevOps & Qualidade',
-        items: ['Docker & Compose', 'Linux', 'Nginx', 'Git / GitHub', 'GitHub Actions (CI/CD)', 'Jest & Vitest'],
+        items: ['Docker & Compose', 'Linux', 'Nginx', 'GitHub Actions (CI/CD)', 'Jest, Vitest & JUnit'],
       },
     ],
     experience: [
@@ -322,23 +351,52 @@ export const PORTFOLIO_COPY: Record<Locale, PortfolioCopy> = {
         ],
         stack: ['Node.js', 'React', 'Docker', 'MongoDB', 'PostgreSQL', 'Redis'],
       },
+      {
+        id: 'jarvis-drive',
+        title: 'J.A.R.V.I.S Drive',
+        badge: 'Proprietary Product • Mobile & AI',
+        description:
+          'Native Android voice assistant built for safe driving: reads and replies to WhatsApp with the screen locked, cross-checks invites against the device calendar, and runs voice commands.',
+        highlights: [
+          'Android app (Kotlin + Jetpack Compose) with offline Vosk wake-word and reactive audio HUD',
+          'Node.js 22 + TypeScript + Docker backend powered by Google Gemini API (with fallback) + Baileys',
+          'FIFO queue with 90s watchdog, 3-state voice confirmation, Jest/JUnit suites, and CI',
+        ],
+        stack: ['Kotlin', 'Jetpack Compose', 'Vosk', 'Node.js', 'Gemini API', 'Docker'],
+        githubUrl: 'https://github.com/brunoectory/jarvis-drive-showcase',
+      },
+      {
+        id: 'compara-precos-ja',
+        title: 'Compara Preços Já',
+        badge: 'Production • Full Stack & AI',
+        description:
+          'Production price comparison platform indexing 109k+ products in SQLite FTS5, featuring WhatsApp price alerts, mobile PWA admin dashboard, and 24/7 Telegram observability.',
+        highlights: [
+          'Instant full-text search (SQLite WAL + FTS5) with smart anti-accessory ranking',
+          'Automated deal analysis using Google Gemini API + local heuristic fallback',
+          'Nginx + Cloudflare edge, LGPD compliance, and live VPS monitoring',
+        ],
+        stack: ['Node.js', 'SQLite FTS5', 'Gemini API', 'Baileys', 'PWA', 'Nginx'],
+        githubUrl: 'https://github.com/brunoectory/comparaprecosja-showcase',
+        liveUrl: 'https://comparaprecosja.com.br',
+      },
     ],
     stackGroups: [
       {
         title: 'Backend & Real-Time',
-        items: ['Node.js', 'TypeScript', 'Express', 'Java', 'Socket.IO', 'RESTful APIs', 'Microservices'],
+        items: ['Node.js', 'TypeScript', 'Express', 'Socket.IO', 'RESTful APIs', 'Microservices'],
       },
       {
-        title: 'Frontend',
-        items: ['React.js', 'TypeScript', 'JavaScript (ES6+)', 'Tailwind CSS', 'Vite', 'HTML5 / CSS3'],
+        title: 'Frontend & Mobile',
+        items: ['React.js', 'TypeScript', 'Tailwind CSS', 'Vite', 'Kotlin', 'Jetpack Compose (Android)'],
       },
       {
-        title: 'Databases & Caching',
-        items: ['MongoDB', 'PostgreSQL', 'Redis (Pub/Sub & Cache)', 'Data Modeling'],
+        title: 'AI, Databases & Cache',
+        items: ['Google Gemini API', 'Vosk (Offline STT)', 'MongoDB', 'PostgreSQL', 'SQLite (FTS5)', 'Redis (Pub/Sub)'],
       },
       {
         title: 'DevOps & Quality',
-        items: ['Docker & Compose', 'Linux', 'Nginx', 'Git / GitHub', 'GitHub Actions (CI/CD)', 'Jest & Vitest'],
+        items: ['Docker & Compose', 'Linux', 'Nginx', 'GitHub Actions (CI/CD)', 'Jest, Vitest & JUnit'],
       },
     ],
     experience: [

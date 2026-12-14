@@ -11,6 +11,8 @@ describe('Bruno Ectory Portfolio', () => {
     expect(screen.getByText('Realtime Messaging Hub')).toBeInTheDocument();
     expect(screen.getByText('Realtime Service Desk UI')).toBeInTheDocument();
     expect(screen.getByText('LIA Service Desk (Grupo Oc)')).toBeInTheDocument();
+    expect(screen.getByText('J.A.R.V.I.S Drive')).toBeInTheDocument();
+    expect(screen.getByText('Compara Preços Já')).toBeInTheDocument();
   });
 
   it('switches language between PT and EN', () => {
@@ -34,7 +36,11 @@ describe('Bruno Ectory Portfolio', () => {
       ),
     ).toBe(true);
 
-    const liveDemoLink = screen.getByRole('link', { name: /testar ao vivo/i });
-    expect(liveDemoLink).toHaveAttribute('href', 'http://38.246.88.79:8080');
+    const liveDemoLinks = screen.getAllByRole('link', { name: /testar ao vivo/i });
+    expect(
+      liveDemoLinks.some(
+        (link) => link.getAttribute('href') === 'http://38.246.88.79:8080',
+      ),
+    ).toBe(true);
   });
 });
