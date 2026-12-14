@@ -199,6 +199,20 @@ export const PORTFOLIO_COPY: Record<Locale, PortfolioCopy> = {
         githubUrl: 'https://github.com/brunoectory/comparaprecosja-showcase',
         liveUrl: 'https://comparaprecosja.com.br',
       },
+      {
+        id: 'dev-alerta',
+        title: 'DevAlerta',
+        badge: 'SaaS • Observabilidade & SDK',
+        description:
+          'Serviço SaaS para monitoramento de uptime, webhooks de deploy do GitHub Actions e picos de erro 500, com alertas diretos no WhatsApp via número central e SDK próprio (devalerta-node).',
+        highlights: [
+          'Worker anti-falso-positivo (3 falhas consecutivas) e verificação OTP de 6 dígitos',
+          'SDK Node.js (devalerta-node) para captura de picos de erro 500 em aplicações cliente',
+          'Painel React 18 + Vite + Tailwind com proxy Nginx, backend Node.js 22 + Jest em Docker',
+        ],
+        stack: ['Node.js', 'TypeScript', 'React', 'Baileys', 'Docker', 'Jest'],
+        githubUrl: 'https://github.com/brunoectory/dev-alerta-showcase',
+      },
     ],
     stackGroups: [
       {
@@ -379,6 +393,20 @@ export const PORTFOLIO_COPY: Record<Locale, PortfolioCopy> = {
         stack: ['Node.js', 'SQLite FTS5', 'Gemini API', 'Baileys', 'PWA', 'Nginx'],
         githubUrl: 'https://github.com/brunoectory/comparaprecosja-showcase',
         liveUrl: 'https://comparaprecosja.com.br',
+      },
+      {
+        id: 'dev-alerta',
+        title: 'DevAlerta',
+        badge: 'SaaS • Observability & SDK',
+        description:
+          'Lean SaaS for uptime monitoring, GitHub Actions deploy webhooks, and 500 error spikes — alerting developers directly on WhatsApp via a central number and custom Node.js SDK (devalerta-node).',
+        highlights: [
+          'Anti-false-positive uptime worker (3 consecutive failures) and 6-digit OTP verification',
+          'Custom Node.js SDK (devalerta-node) to capture 500 error spikes in client applications',
+          'React 18 + Vite + Tailwind dashboard behind Nginx proxy, Node.js 22 + Jest backend in Docker',
+        ],
+        stack: ['Node.js', 'TypeScript', 'React', 'Baileys', 'Docker', 'Jest'],
+        githubUrl: 'https://github.com/brunoectory/dev-alerta-showcase',
       },
     ],
     stackGroups: [

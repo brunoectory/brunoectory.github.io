@@ -13,6 +13,7 @@ describe('Bruno Ectory Portfolio', () => {
     expect(screen.getByText('LIA Service Desk (Grupo Oc)')).toBeInTheDocument();
     expect(screen.getByText('J.A.R.V.I.S Drive')).toBeInTheDocument();
     expect(screen.getByText('Compara Preços Já')).toBeInTheDocument();
+    expect(screen.getByText('DevAlerta')).toBeInTheDocument();
   });
 
   it('switches language between PT and EN', () => {
