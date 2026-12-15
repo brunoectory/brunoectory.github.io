@@ -217,19 +217,19 @@ export const PORTFOLIO_COPY: Record<Locale, PortfolioCopy> = {
     stackGroups: [
       {
         title: 'Backend & Tempo Real',
-        items: ['Node.js', 'TypeScript', 'Express', 'Socket.IO', 'APIs RESTful', 'Microsserviços'],
+        items: ['Node.js', 'TypeScript', 'Express', 'Python', 'Directus', 'Socket.IO', 'APIs RESTful', 'Microsserviços'],
       },
       {
         title: 'Frontend & Mobile',
-        items: ['React.js', 'TypeScript', 'Tailwind CSS', 'Vite', 'Kotlin', 'Jetpack Compose (Android)'],
+        items: ['React.js', 'Angular 20 (SSR)', 'React Native / Expo', 'TypeScript', 'Tailwind CSS', 'Vite', 'Kotlin', 'Jetpack Compose'],
       },
       {
-        title: 'IA, Bancos & Cache',
-        items: ['Google Gemini API', 'Vosk (STT offline)', 'MongoDB', 'PostgreSQL', 'SQLite (FTS5)', 'Redis (Pub/Sub)'],
+        title: 'IA, Mensageria & Bancos',
+        items: ['OpenAI / GPT & RAG', 'Google Gemini API', 'Vosk (STT offline)', 'WhatsApp Cloud / Evolution API', 'MongoDB', 'PostgreSQL', 'SQLite (FTS5)', 'Redis (Pub/Sub)'],
       },
       {
         title: 'DevOps & Qualidade',
-        items: ['Docker & Compose', 'Linux', 'Nginx', 'GitHub Actions (CI/CD)', 'Jest, Vitest & JUnit'],
+        items: ['Docker & Compose', 'Traefik / Nginx', 'Linux', 'GitHub Actions (CI/CD)', 'Jest, Vitest & JUnit'],
       },
     ],
     experience: [
@@ -239,10 +239,11 @@ export const PORTFOLIO_COPY: Record<Locale, PortfolioCopy> = {
         period: 'Fev 2025 — Atual',
         location: 'Sorocaba, SP',
         bullets: [
-          'Desenvolvimento e evolução contínua da plataforma multitenant LIA Service Desk.',
-          'Arquitetura de microsserviços com Docker, Node.js e Redis para distribuição de eventos em tempo real.',
-          'Implementação de chat corporativo, WebSockets (Socket.IO) e gateways WhatsApp (Baileys) / WebChat.',
-          'Modelagem e otimização de consultas em MongoDB e PostgreSQL com suítes de testes Jest.',
+          'LIA Service Desk: desenvolvimento de plataforma multitenant em Node.js, TypeScript, React, Socket.IO, Redis, PostgreSQL e MongoDB em microsserviços Docker.',
+          'OcHub: atuação em módulos Angular 20 (SSR) com API Node.js/Express e Directus (CRM, marketing, agentes de IA com RAG local e integrações Google).',
+          'Belle Bot: plataforma de e-commerce com chatbot WhatsApp (React, Node.js/Express, MongoDB, Redis, Socket.IO, JWT/Google OAuth e deploy Docker + Traefik/SSL).',
+          'OcZap: aplicativo mobile em React Native/Expo (TypeScript) integrado à LIA via API WebChat e Socket.IO em tempo real.',
+          'Integrações com WhatsApp (Cloud API, Evolution API e Baileys), Telegram, gateways de pagamento, OpenAI/GPT e desenvolvimento Android nativo em Kotlin + Jetpack Compose.',
         ],
       },
     ],
@@ -264,6 +265,18 @@ export const PORTFOLIO_COPY: Record<Locale, PortfolioCopy> = {
         institution: 'UNICIVE — Centro Universitário Cidade Verde',
         period: '2023 — 2025',
         status: 'Concluído',
+      },
+      {
+        degree: 'Processamento de Linguagem Natural: Python e Representação Vetorial (40h)',
+        institution: 'UNICIVE — Centro Universitário Cidade Verde',
+        period: 'Dez 2026',
+        status: 'Certificado',
+      },
+      {
+        degree: 'Curso Web Frontend: Fundamentos HTML, CSS e JS + 10 Projetos (131,5h)',
+        institution: 'Udemy — Daniel Tapias Morales / Serliv',
+        period: 'Mai 2025',
+        status: 'Certificado',
       },
       {
         degree: 'Extensão em Engenharia do Conhecimento (40h)',
@@ -412,19 +425,19 @@ export const PORTFOLIO_COPY: Record<Locale, PortfolioCopy> = {
     stackGroups: [
       {
         title: 'Backend & Real-Time',
-        items: ['Node.js', 'TypeScript', 'Express', 'Socket.IO', 'RESTful APIs', 'Microservices'],
+        items: ['Node.js', 'TypeScript', 'Express', 'Python', 'Directus', 'Socket.IO', 'RESTful APIs', 'Microservices'],
       },
       {
         title: 'Frontend & Mobile',
-        items: ['React.js', 'TypeScript', 'Tailwind CSS', 'Vite', 'Kotlin', 'Jetpack Compose (Android)'],
+        items: ['React.js', 'Angular 20 (SSR)', 'React Native / Expo', 'TypeScript', 'Tailwind CSS', 'Vite', 'Kotlin', 'Jetpack Compose'],
       },
       {
-        title: 'AI, Databases & Cache',
-        items: ['Google Gemini API', 'Vosk (Offline STT)', 'MongoDB', 'PostgreSQL', 'SQLite (FTS5)', 'Redis (Pub/Sub)'],
+        title: 'AI, Messaging & Databases',
+        items: ['OpenAI / GPT & RAG', 'Google Gemini API', 'Vosk (Offline STT)', 'WhatsApp Cloud / Evolution API', 'MongoDB', 'PostgreSQL', 'SQLite (FTS5)', 'Redis (Pub/Sub)'],
       },
       {
         title: 'DevOps & Quality',
-        items: ['Docker & Compose', 'Linux', 'Nginx', 'GitHub Actions (CI/CD)', 'Jest, Vitest & JUnit'],
+        items: ['Docker & Compose', 'Traefik / Nginx', 'Linux', 'GitHub Actions (CI/CD)', 'Jest, Vitest & JUnit'],
       },
     ],
     experience: [
@@ -434,10 +447,11 @@ export const PORTFOLIO_COPY: Record<Locale, PortfolioCopy> = {
         period: 'Feb 2025 — Present',
         location: 'Sorocaba, Brazil',
         bullets: [
-          'Development and continuous evolution of the multitenant LIA Service Desk platform.',
-          'Microservices architecture using Docker, Node.js, and Redis for real-time event distribution.',
-          'Corporate chat, Socket.IO WebSockets, and WhatsApp (Baileys) / WebChat gateways.',
-          'MongoDB and PostgreSQL query optimization backed by Jest unit and integration suites.',
+          'LIA Service Desk: multitenant customer support platform built with Node.js, TypeScript, React, Socket.IO, Redis, PostgreSQL, and MongoDB on Docker microservices.',
+          'OcHub: Angular 20 (SSR) modules backed by Node.js/Express and Directus (CRM, marketing, local RAG AI agents, and Google integrations).',
+          'Belle Bot: e-commerce platform with WhatsApp chatbot (React, Node.js/Express, MongoDB, Redis, Socket.IO, JWT/Google OAuth, and Docker + Traefik/SSL).',
+          'OcZap: React Native/Expo (TypeScript) mobile app integrated in real time with LIA via WebChat API and Socket.IO.',
+          'Integrations with WhatsApp (Cloud API, Evolution API, Baileys), Telegram, payment gateways, OpenAI/GPT, and native Android development in Kotlin + Jetpack Compose.',
         ],
       },
     ],
@@ -459,6 +473,18 @@ export const PORTFOLIO_COPY: Record<Locale, PortfolioCopy> = {
         institution: 'UNICIVE — Centro Universitário Cidade Verde',
         period: '2023 — 2025',
         status: 'Completed',
+      },
+      {
+        degree: 'Natural Language Processing: Python & Vector Representation (40h)',
+        institution: 'UNICIVE — Centro Universitário Cidade Verde',
+        period: 'Dec 2026',
+        status: 'Certified',
+      },
+      {
+        degree: 'Web Frontend Course: HTML, CSS & JS Fundamentals + 10 Projects (131.5h)',
+        institution: 'Udemy — Daniel Tapias Morales / Serliv',
+        period: 'May 2025',
+        status: 'Certified',
       },
       {
         degree: 'Knowledge Engineering Extension Course (40h)',
